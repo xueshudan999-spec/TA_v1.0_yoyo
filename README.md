@@ -33,7 +33,7 @@
 - [01. NPR 角色渲染 (NPR Rendering)](./NPR/NPR.shader)
 - [02. 全屏故障后处理 (Post Processing)](./Post_Processing/Post_Processing.shader)
 - [03. PBR 枪械渲染 (PBR Weapon)](./PBR/PBR.shader)
-- [04. 视差卡牌 (Parallax Card)](./Parallax%20Card/Parallax%20Card.shader)
+- [04. 视差卡牌 (Parallax Card)](./Parallax_Card/Parallax_Card.shader)
 - [05. 体积云 (Volumetric Cloud)](./volumetric%20cloud/volumetric%20cloud.shader)
 - [06. 故障特效 (Glitch)](./Glitch/Glitch.shader)
 - [07. 极光天空盒 (Skybox)](./Sky/Sky.shader)
