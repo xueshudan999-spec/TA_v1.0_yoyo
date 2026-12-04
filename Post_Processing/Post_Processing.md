@@ -49,9 +49,6 @@ HSV 调色：内置了RGBToHSV与HSVToRGB函数，独立调整色相、饱和度
 由于该Shader将所有功能集成在一个Pass中，且进行了多次纹理采样。
 优点：算力集中，不像多个后处理脚本那样频繁调用Graphics.Blit导致显存带宽压力过大。
 
-优化空间：
-纹理采样：代码中采样 _MainTex(3次, RGB Split)、_NoiseTex(2次)、_Noise1Tex、_Noise2Tex，共计7次屏幕空间/纹理采样。后续可将_Noise1Tex与_Noise2Tex打包至同一张RGBA贴图的不同通道中。
-
 5. 最终效果展示
 详见视频链接
 
